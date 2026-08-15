@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# Automata produced by siw.py; the source .bin files are committed
+*_indexed.bin
